@@ -1,0 +1,172 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yosef AI Tools</title>
+    <meta
+      name="description"
+      content="Discover leading AI assistants, coding tools, media generators, cloud platforms, and research labs."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">Y</span>
+            <div>
+              <p class="brand-name">Yosef AI Tools</p>
+              <p class="brand-tag">Discover the next wave of intelligent technology</p>
+            </div>
+          </div>
+          <a href="#categories" class="topbar-link">Explore Categories</a>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <span class="eyebrow">Technology Platform</span>
+            <h1>AI tools, developer platforms, and modern technologies in one place.</h1>
+            <p>
+              Yosef AI Tools helps visitors discover high-impact AI assistants, coding tools,
+              creative generators, cloud ecosystems, and research leaders through clear
+              categories and guided recommendations.
+            </p>
+            <div class="hero-actions">
+              <a href="#categories" class="button button-primary">Browse Platform</a>
+              <button class="button button-secondary" id="open-chatbot">
+                Ask Yosef AI Assistant
+              </button>
+            </div>
+          </section>
+
+          <aside class="hero-panel">
+            <p class="panel-label">Featured Sections</p>
+            <div class="hero-stat-grid">
+              <article>
+                <strong>AI Assistants</strong>
+                <span>Chat, search, automate, and collaborate</span>
+              </article>
+              <article>
+                <strong>AI Coding Tools</strong>
+                <span>Developer copilots and intelligent IDEs</span>
+              </article>
+              <article>
+                <strong>AI Video Generation</strong>
+                <span>Create clips, avatars, and presentations</span>
+              </article>
+              <article>
+                <strong>AI Research Labs</strong>
+                <span>Track the organizations shaping the field</span>
+              </article>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section" id="categories">
+          <div class="section-heading">
+            <span class="eyebrow">Platform Sections</span>
+            <h2>Explore every category the assistant knows.</h2>
+          </div>
+
+          <div class="category-grid">
+            <article class="category-card">
+              <h3>AI Assistants</h3>
+              <p>General-purpose assistants for research, writing, productivity, and guidance.</p>
+            </article>
+            <article class="category-card">
+              <h3>AI Agents</h3>
+              <p>Autonomous workflows, orchestration systems, and multi-step automation tools.</p>
+            </article>
+            <article class="category-card">
+              <h3>AI Coding Tools</h3>
+              <p>Pair-programming assistants, code generation, debugging, and IDE integrations.</p>
+            </article>
+            <article class="category-card">
+              <h3>AI Image Generation</h3>
+              <p>Create artwork, product visuals, and concept imagery from text prompts.</p>
+            </article>
+            <article class="category-card">
+              <h3>AI Video Generation</h3>
+              <p>Generate animations, marketing videos, talking avatars, and cinematic scenes.</p>
+            </article>
+            <article class="category-card">
+              <h3>AI Voice Tools</h3>
+              <p>Voice cloning, text-to-speech, dubbing, and speech enhancement platforms.</p>
+            </article>
+            <article class="category-card">
+              <h3>AI Cloud Platforms</h3>
+              <p>Managed AI infrastructure, APIs, MLOps tools, and model deployment stacks.</p>
+            </article>
+            <article class="category-card">
+              <h3>AI Research Labs</h3>
+              <p>Leading organizations driving breakthroughs in multimodal and frontier AI.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <section
+      class="chatbot"
+      id="chatbot"
+      aria-label="Yosef AI Assistant chatbot"
+      data-open="false"
+      data-lang="en"
+    >
+      <button
+        class="chatbot-launcher"
+        id="chatbot-launcher"
+        type="button"
+        aria-controls="chatbot-panel"
+        aria-expanded="false"
+      >
+        <span class="launcher-rings" aria-hidden="true"></span>
+        <span class="launcher-icon" aria-hidden="true">AI</span>
+        <span class="launcher-text">Yosef AI Assistant</span>
+      </button>
+
+      <div class="chatbot-panel" id="chatbot-panel" role="dialog" aria-modal="false">
+        <header class="chatbot-header">
+          <div class="assistant-id">
+            <span class="assistant-avatar assistant-avatar-ai">YA</span>
+            <div>
+              <strong>Yosef AI Assistant</strong>
+              <p id="chatbot-status">Online</p>
+            </div>
+          </div>
+          <button class="chatbot-close" id="chatbot-close" type="button" aria-label="Close chat">
+            ×
+          </button>
+        </header>
+
+        <div class="chatbot-quick-actions" id="chatbot-quick-actions"></div>
+
+        <div class="chatbot-messages" id="chatbot-messages" aria-live="polite"></div>
+
+        <form class="chatbot-input" id="chatbot-form">
+          <label class="sr-only" for="chatbot-text">Type your message</label>
+          <input
+            id="chatbot-text"
+            type="text"
+            autocomplete="off"
+            placeholder="Ask about AI tools..."
+            maxlength="400"
+          />
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
